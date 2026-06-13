@@ -1,0 +1,12 @@
+*/
+!.gitignore
+!README.md
+!map_source/zm/zm_executive.bak
+!map_source/zm/zm_executive.map
+!map_source/_prefabs/zm/mystery_box_locations/
+!map_source/_prefabs_maya/
+!usermaps/zm_executive/english/
+!usermaps/zm_executive/gamedata/
+!usermaps/zm_executive/scripts/
+!usermaps/zm_executive/sound/
+!usermaps/zm_executive/zone_source/
