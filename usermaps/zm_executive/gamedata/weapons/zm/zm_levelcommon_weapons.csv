@@ -12,11 +12,11 @@ ar_accurate,ar_accurate_upgraded,,1500,rifle,,,,,TRUE,FALSE,FALSE,,,FALSE,TRUE,r
 ar_cqb,ar_cqb_upgraded,,1600,rifle,,,,,TRUE,FALSE,FALSE,,,FALSE,TRUE,rifle,,,							//hvk
 ar_damage,ar_damage_upgraded,,2000,rifle,,,,,TRUE,FALSE,FALSE,,,FALSE,TRUE,rifle,,,						//man-o-war
 ar_longburst,ar_longburst_upgraded,,1500,rifle,,,,,FALSE,FALSE,FALSE,,,FALSE,TRUE,rifle,,,				//m8a7
-ar_marksman,ar_marksman_upgraded,,500,rifle,,,,,TRUE,FALSE,FALSE,,,FALSE,TRUE,rifle,,,					//sheiva
+ar_marksman,ar_marksman_upgraded,,500,rifle,,,,,FALSE,FALSE,FALSE,,,FALSE,TRUE,rifle,,,					//sheiva
 ar_standard,ar_standard_upgraded,,1400,rifle,,,,,FALSE,FALSE,FALSE,,,FALSE,TRUE,rifle,,,				//kn-44
 
 lmg_cqb,lmg_cqb_upgraded,,2200,lmg,,,,,TRUE,FALSE,FALSE,,,FALSE,TRUE,lmg,,,								//dingo
-lmg_heavy,lmg_heavy_upgraded,,2300,lmg,,,,,TRUE,FALSE,FALSE,,,FALSE,TRUE,lmg,,,							//gorgon
+lmg_heavy,lmg_heavy_upgraded,,2300,lmg,,,,,FALSE,FALSE,FALSE,,,FALSE,TRUE,lmg,,,							//gorgon
 lmg_light,lmg_light_upgraded,,2000,lmg,,,,,TRUE,FALSE,FALSE,,,FALSE,TRUE,lmg,,,							//brm
 lmg_slowfire,lmg_slowfire_upgraded,,1500,lmg,,,,,TRUE,FALSE,FALSE,,,FALSE,TRUE,lmg,,,					//dredge
 
@@ -30,16 +30,16 @@ shotgun_pump,shotgun_pump_upgraded,,750,shotgun,,,,,FALSE,FALSE,FALSE,,,FALSE,TR
 shotgun_semiauto,shotgun_semiauto_upgraded,,2000,shotgun,,,,,TRUE,FALSE,FALSE,,,FALSE,TRUE,shotgun,,,	//brecci
 
 launcher_standard,launcher_standard_upgraded,,10000,,,,,,TRUE,FALSE,FALSE,,,FALSE,TRUE,special,TRUE,,	//xm-53
-//launcher_multi,launcher_multi_upgraded,,2000,launcher,,,,,TRUE,FALSE,FALSE,,,FALSE,TRUE,special,TRUE,,//l4 siege
+//launcher_multi,launcher_multi_upgraded,,2000,launcher,,,,,FALSE,FALSE,FALSE,,,FALSE,TRUE,special,TRUE,,//l4 siege
 
 smg_burst,smg_burst_upgraded,,700,smg,,,,,TRUE,FALSE,FALSE,,,FALSE,TRUE,smg,,,							//pharo
 smg_capacity,smg_capacity_upgraded,,2000,smg,,,,,TRUE,FALSE,FALSE,,,FALSE,TRUE,smg,,,					//weevil
 smg_fastfire,smg_fastfire_upgraded,,1250,smg,,,,,FALSE,FALSE,FALSE,,,FALSE,TRUE,smg,,,					//vesper
 smg_standard,smg_standard_upgraded,,1250,smg,,,,,FALSE,FALSE,FALSE,,,FALSE,TRUE,smg,,,					//kuda
-smg_versatile,smg_versatile_upgraded,,1300,smg,,,,,TRUE,FALSE,FALSE,,,FALSE,TRUE,smg,,,					//vmp
+smg_versatile,smg_versatile_upgraded,,1300,smg,,,,,FALSE,FALSE,FALSE,,,FALSE,TRUE,smg,,,					//vmp
 
 sniper_fastbolt,sniper_fastbolt_upgraded,,2000,sniper,,,,,TRUE,FALSE,FALSE,,,FALSE,TRUE,sniper,,,		//locus
-sniper_fastsemi,sniper_fastsemi_upgraded,,2000,sniper,,,,,FALSE,FALSE,FALSE,,,FALSE,TRUE,sniper,,,		//drakon
+sniper_fastsemi,sniper_fastsemi_upgraded,,2000,sniper,,,,,TRUE,FALSE,FALSE,,,FALSE,TRUE,sniper,,,		//drakon
 sniper_powerbolt,sniper_powerbolt_upgraded,,2000,sniper,,,,,TRUE,FALSE,FALSE,,,FALSE,TRUE,sniper,,,		//svg
 
 zod_riotshield,zod_riotshield_upgraded,,3000,,,,,,FALSE,FALSE,FALSE,,,FALSE,TRUE,special,TRUE,,					//rocket shield
@@ -48,7 +48,7 @@ hero_gravityspikes_melee,hero_gravityspikes_melee,,500,,,,,,FALSE,FALSE,FALSE,,,
 smg_sten,smg_sten_upgraded,,2000,rifle,,,,,TRUE,FALSE,FALSE,,,FALSE,TRUE,smg,,,									//bootlegger
 
 ar_famas,ar_famas_upgraded,,1800,rifle,,,,,TRUE,FALSE,FALSE,,,FALSE,TRUE,rifle,,,reddot grip										//famas
-//ar_garand,ar_garand_upgraded,,1500,rifle,,,,,TRUE,FALSE,FALSE,,,FALSE,TRUE,rifle,,,reflex rf										//m1 garand
+//ar_garand,ar_garand_upgraded,,1500,rifle,,,,,FALSE,FALSE,FALSE,,,FALSE,TRUE,rifle,,,reflex rf										//m1 garand
 smg_mp40,smg_mp40_upgraded,,1400,smg,,,,,TRUE,FALSE,FALSE,,,FALSE,TRUE,smg,,,stalker quickdraw										//mp40
 smg_ppsh,smg_ppsh_upgraded,,2200,smg,,,,,TRUE,FALSE,FALSE,,,FALSE,TRUE,smg,,,														//ppsh
 //special_crossbow_dw,special_crossbow_dw_upgraded,,2500,dual,,,,,TRUE,FALSE,FALSE,,,FALSE,FALSE,special,TRUE,,						//crossbow
