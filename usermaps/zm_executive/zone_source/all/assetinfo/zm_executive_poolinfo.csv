@@ -3,12 +3,12 @@ physpreset,276,3
 physconstraints,159,0
 destructibledef,128,0
 xanim,25000,556
-xmodel,10240,69
-xmodelmesh,34816,347
-material,20480,226
+xmodel,10240,72
+xmodelmesh,34816,361
+material,20480,240
 computeshaderset,256,0
-techset,1024,45
-image,49152,419
+techset,1024,46
+image,49152,439
 sound,32,1
 sound_patch,16,0
 col_map,2,1

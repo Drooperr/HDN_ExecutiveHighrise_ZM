@@ -3,4 +3,40 @@ INFO: AI will not use BAD NODES, and will error if forced to do so.
 INFO: USELESS NODES can be used by AI, but AI will not be able to shoot enemies.
 --------------------------------------------------------------------------------
 
+begin negotiation node at ( 119, -1080, 1435 ) will be off the navmesh in game, marked as a bad node
+
+end negotiation node at ( 174, -1080, 1308 ) will be off the navmesh in game, marked as a bad node
+
+begin negotiation node at ( 489, -1032, 1498.1 ) will be off the navmesh in game, marked as a bad node
+
+end negotiation node at ( 438, -1032, 1308 ) will be off the navmesh in game, marked as a bad node
+
+begin negotiation node at ( 335, -2379, 1516 ) will be off the navmesh in game, marked as a bad node
+
+end negotiation node at ( 335, -2325, 1332 ) will be off the navmesh in game, marked as a bad node
+
+begin negotiation node at ( -198.5, 188.5, 1240 ) will be off the navmesh in game, marked as a bad node
+
+end negotiation node at ( -150, 189, 1335.6 ) will be off the navmesh in game, marked as a bad node
+
+end negotiation node at ( -214, 156, 1241 ) will be off the navmesh in game, marked as a bad node
+
+begin negotiation node at ( -149.5, 156.5, 1335.5 ) will be off the navmesh in game, marked as a bad node
+
+begin negotiation node at ( 65.5, -717.5, 1286.3 ) will be off the navmesh in game, marked as a bad node
+
+end negotiation node at ( 65, -669, 1377 ) will be off the navmesh in game, marked as a bad node
+
+begin negotiation node at ( 65, -637, 1377 ) will be off the navmesh in game, marked as a bad node
+
+end negotiation node at ( 65, -586, 1250 ) will be off the navmesh in game, marked as a bad node
+
+end negotiation node at ( -268, -38, 1241 ) will be off the navmesh in game, marked as a bad node
+
+begin negotiation node at ( -332.5, -38.5, 1313 ) will be off the navmesh in game, marked as a bad node
+
+begin negotiation node at ( 593, -1032, 1498.1 ) will be off the navmesh in game, marked as a bad node
+
+end negotiation node at ( 542, -1032, 1308 ) will be off the navmesh in game, marked as a bad node
+
 

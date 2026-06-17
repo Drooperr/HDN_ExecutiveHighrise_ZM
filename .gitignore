@@ -11,6 +11,8 @@ map_source/zm/
 usermaps/
 !usermaps/zm_executive/
 usermaps/zm_executive/zone/
+texture_assets/
+!texture_assets/executive_textures/
 
 archetypes/
 art_assets/
@@ -30,7 +32,6 @@ sound/
 sound_assets/
 source_data/
 sw4/
-texture_assets/
 video/
 win64/
 xanim_export/
